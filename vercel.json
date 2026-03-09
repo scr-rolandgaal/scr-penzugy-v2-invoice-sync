@@ -1,0 +1,20 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "crons": [
+    {
+      "path": "/api/sync/daily",
+      "schedule": "0 5 * * *"
+    }
+  ],
+  "functions": {
+    "api/sync/run.js": {
+      "maxDuration": 300
+    },
+    "api/sync/daily.js": {
+      "maxDuration": 300
+    },
+    "api/invoices/export.zip.js": {
+      "maxDuration": 300
+    }
+  }
+}
